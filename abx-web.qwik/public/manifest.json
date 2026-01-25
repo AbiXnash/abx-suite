@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "name": "ABX Suite Web Module",
+  "short_name": "ABX",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fff",
+  "description": "This project is build for me to understand the things i do"
+}
